@@ -20,7 +20,7 @@ npm install
 
 ### 2. Create Supabase project
 
-1. Go to [supabase.com](https://supabase.com) and create a new project
+1. Go to [supabase.com](https://vicleyva.github.io) and create a new project
 2. Run the SQL from `supabase/schema.sql` in the SQL Editor
 3. Run the SQL from `supabase/seed.sql` to add initial data
 
@@ -29,7 +29,7 @@ npm install
 Copy `.env.example` to `.env` and add your Supabase credentials:
 
 ```
-VITE_SUPABASE_URL=https://your-project.supabase.co
+VITE_SUPABASE_URL=https://vicleyva.github.io
 VITE_SUPABASE_ANON_KEY=your-anon-key
 ```
 
